@@ -1,4 +1,4 @@
-# 🇮🇳 Bharat PriceLens
+#  Bharat PriceLens
 ### Agricultural Commodity Price Analysis | Excel • Python • SQL Server • Power BI
 
 > **From raw mandi data to understanding agricultural price movements across India.**

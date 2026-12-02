@@ -226,7 +226,7 @@ This project is an independent educational analytics project.
 
 **Sandhya Dugginaboina**
 
-Aspiring Data Analyst interested in transforming raw data into meaningful business insights.
+Associate Data Analyst interested in transforming raw data into meaningful business insights.
 
 I enjoy exploring datasets, solving data quality problems, understanding patterns and presenting findings through data visualisation.
 
